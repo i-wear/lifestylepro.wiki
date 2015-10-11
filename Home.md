@@ -1,0 +1,5 @@
+Find tips to save money when you make shopping for clothes and accessories. If you find a cool brand that offer big discounts or freebies, let them share with our community. I wear trendy clothes is dedicated for woman's around the world to share their experience when they shop online or from shopping centre.
+
+Searching for freebies
+
+Everyone want to get free things, but woman's most they want clothes and accessories. Why not, we like to be beautiful, we like to be trendy, so if we get something free is completing the design. In a community like i-wear.biz is so awesome to see girls how they swap their clothes for free, or how they selling their clothes and accessories for pennies. Lets not be rude and get rather with unwanted items from your wardrobe. Give them to somebody else who might need them. This is how it goes for a better world and make people happy with small things.We addicted people for shopping say 1000 thank you for people who join the community to offer clothes for minimum charges.Check out the community dedicated for people passionate about shopping at www.i-wear.biz
